@@ -1,0 +1,6 @@
+.vscode
+.claude
+dist
+node_modules
+build
+.npmrc

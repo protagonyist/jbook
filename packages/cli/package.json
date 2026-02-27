@@ -1,0 +1,32 @@
+{
+  "name": "protagonist-jsnote",
+  "version": "0.1.0",
+  "description": "",
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "dist"
+  ],
+  "bin": "dist/index.js",
+  "scripts": {
+    "start": "tsc --watch --preserveWatchOutput",
+    "command": "tsx src/index.ts",
+    "prepublishOnly": "esbuild src/index.ts --format=esm --platform=node --outfile=dist/index.js --bundle --minify --define:process.env.NODE_ENV=\\\"production\\\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@protagonist-jsnote/client": "^1.0.0"
+  },
+  "devDependencies": {
+    "@protagonist-jsnote/api": "^0.1.0",
+    "@types/node": "^25.2.3",
+    "commander": "^14.0.3",
+    "esbuild": "^0.27.3",
+    "typescript": "^5.9.3"
+  },
+  "gitHead": "14d93af754961b8d113f361d1e7ba069faa92464"
+}

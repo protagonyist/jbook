@@ -1,0 +1,10 @@
+{
+  "name": "root",
+  "private": true,
+  "devDependencies": {
+    "lerna": "^9.0.4"
+  },
+  "scripts": {
+    "start": "lerna run start --parallel"
+  }
+}
