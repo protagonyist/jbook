@@ -1,6 +1,6 @@
 {
   "name": "@protagonist-jsnote/api",
-  "version": "0.2.0-alpha.0",
+  "version": "0.3.0-alpha.0",
   "description": "",
   "publishConfig": {
     "access": "public"
@@ -24,7 +24,7 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@protagonist-jsnote/client": "^0.2.0-alpha.0",
+    "@protagonist-jsnote/client": "^0.3.0-alpha.0",
     "cors": "^2.8.6",
     "express": "^5.2.1",
     "http-proxy-middleware": "^3.0.5"
