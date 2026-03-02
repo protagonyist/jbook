@@ -1,6 +1,6 @@
 {
   "name": "protagonist-jsnote",
-  "version": "0.1.0",
+  "version": "0.2.0-alpha.0",
   "description": "",
   "publishConfig": {
     "access": "public"
@@ -22,7 +22,7 @@
     "@protagonist-jsnote/client": "^1.0.0"
   },
   "devDependencies": {
-    "@protagonist-jsnote/api": "^0.1.0",
+    "@protagonist-jsnote/api": "^0.2.0-alpha.0",
     "@types/node": "^25.2.3",
     "commander": "^14.0.3",
     "esbuild": "^0.27.3",
