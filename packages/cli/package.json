@@ -12,7 +12,7 @@
   "scripts": {
     "start": "tsc --watch --preserveWatchOutput",
     "command": "tsx src/index.ts",
-    "prepublishOnly": "esbuild src/index.ts --format=esm --platform=node --outfile=dist/index.js --bundle --minify --define:process.env.NODE_ENV=\\\"production\\\""
+    "prepublishOnly": "node esbuild.config.js"
   },
   "keywords": [],
   "author": "",
